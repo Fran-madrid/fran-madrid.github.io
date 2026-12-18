@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fran Morales · Apps</title>
-<meta name="description" content="Apps para móvil hechas por Fran Morales: Astro Tycoon, Colonia Ares y Nestosaur.">
+<title>Fran Morales · Apps y Nodora IA</title>
+<meta name="description" content="Apps para móvil hechas por Fran Morales (Astro Tycoon, Colonia Ares, Mi Tren No Para, Nestosaur) y su agencia de inteligencia artificial para empresas, Nodora IA.">
 <link rel="icon" type="image/svg+xml" href="icono.svg">
 <style>
   /* Portada común de todas las apps: una columna, una tarjeta por app */
@@ -20,6 +20,11 @@
   .app h2 { margin: 0; font-size: 20px; }
   .app p { margin: 2px 0 0; color: var(--suave); font-size: 15px; }
   a { color: var(--acento); }
+  .seccion { margin: 12px 0 -4px; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
+  .agencia { background: linear-gradient(135deg, #061529, #0a2340); border-color: rgba(0,210,255,.35); }
+  .agencia:hover, .agencia:focus-visible { border-color: #00D2FF; }
+  .agencia img { border-radius: 50%; }
+  .agencia .web { color: #00D2FF; font-size: 14px; margin-top: 6px; }
   footer { margin-top: 16px; color: var(--suave); font-size: 14px; }
   footer p { margin: 4px 0; }
 </style>
@@ -28,8 +33,21 @@
 <main>
   <header>
     <h1>Fran Morales</h1>
-    <p class="intro">Apps para móvil hechas con cariño, sin registros y respetando tu privacidad.</p>
+    <p class="intro">Apps para móvil hechas con cariño, sin registros y respetando tu privacidad. Y, para empresas, mi agencia de inteligencia artificial.</p>
   </header>
+
+  <h2 class="seccion">Agencia de IA</h2>
+
+  <a class="app agencia" href="https://nodoraia.es" rel="noopener">
+    <img src="nodora-ia.svg" alt="">
+    <div>
+      <h2>Nodora IA</h2>
+      <p>Inteligencia Artificial que trabaja para tu negocio: diagnósticos de IA, agentes que atienden a tus clientes por WhatsApp y gestionan citas, y automatización de procesos a medida.</p>
+      <p class="web">nodoraia.es →</p>
+    </div>
+  </a>
+
+  <h2 class="seccion">Apps para móvil</h2>
 
   <a class="app" href="astro-tycoon-web/">
     <img src="astro-tycoon-web/icon.svg" alt="">
